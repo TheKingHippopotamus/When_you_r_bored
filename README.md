@@ -1,6 +1,8 @@
 # ♠♥♦♣ Royal Blackjack Casino
 
-A professional casino-style Blackjack game built with **Next.js**, **TypeScript**, and **Zustand** for state management.
+A professional casino-style Blackjack game built with **Next.js 16**, **TypeScript**, and **Zustand** for state management.
+
+> 🎮 **When you're bored** - Play a classic casino game right in your browser!
 
 ## 🎰 Project Structure
 
@@ -97,12 +99,14 @@ Visit: `http://localhost:3000`
 
 ## 🛠️ Technical Details
 
-- **Framework:** Next.js 14 (App Router)
-- **Language:** TypeScript
-- **State Management:** Zustand
+- **Framework:** Next.js 16 (App Router)
+- **Language:** TypeScript 5.7
+- **State Management:** Zustand 5
+- **React:** React 19
 - **Styling:** CSS with animations
 - **Game Logic:** Client-side TypeScript classes
 - **State:** Client-side Zustand store
+- **No Backend Required:** Fully client-side game logic
 
 ## 📝 Available Scripts
 
@@ -147,6 +151,44 @@ Visit: `http://localhost:3000`
 - Node.js 18+ 
 - npm or yarn
 
+## 🚀 Deployment
+
+This project can be easily deployed to:
+- **Vercel** (recommended for Next.js)
+- **Netlify**
+- **Any Node.js hosting platform**
+
+Simply run `npm run build` and deploy the `.next` folder.
+
+## 📦 Installation
+
+```bash
+# Clone the repository
+git clone git@github.com:TheKingHippopotamus/When_you_r_bored.git
+
+# Navigate to the game directory
+cd When_you_r_bored/games/blackJack
+
+# Install dependencies
+npm install
+
+# Run development server
+npm run dev
+```
+
+## 🎯 Features Highlights
+
+- ✅ **Zero Backend** - All game logic runs client-side
+- ✅ **Type-Safe** - Full TypeScript support
+- ✅ **Responsive** - Works on desktop, tablet, and mobile
+- ✅ **Fast** - Optimized with Next.js 16
+- ✅ **Modern** - Built with React 19 and latest technologies
+- ✅ **Secure** - No vulnerabilities (0 security issues)
+
+## 🐛 Issues & Contributions
+
+Found a bug or want to contribute? Feel free to open an issue or submit a pull request!
+
 ## 📝 License
 
 Feel free to use and modify this project!
@@ -155,5 +197,4 @@ Feel free to use and modify this project!
 
 **Ready to play?** Navigate to `games/blackJack`, run `npm run dev` and visit `http://localhost:3000` 🎰
 
-
-# When_you_r_bored
+**Repository:** [When_you_r_bored](https://github.com/TheKingHippopotamus/When_you_r_bored)
